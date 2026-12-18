@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.14.0"
+  version: "0.14.1"
 
 package:
   name: conda-workspaces
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/conda-workspaces/conda_workspaces-${{ version }}.tar.gz
-  sha256: ad3f859b5401e56b50d3e1bd07a79e945ebcfa48e57bb7877c2a4748fb66d32b
+  sha256: dd24bb4c094e0b806c99d4bca014d34235721ad5dd324ba17b9ae482c46caa7a
 
 build:
   number: 0
